@@ -4,7 +4,7 @@ title: "Home"
 
 # Welcome to Our Hugo Demo
 
-This is a minimal static website built with [Hugo](https://gohugo.io/).
+This is a space where I will practice building a website.  [Hugo](https://gohugo.io/).
 
 ## Quick Start
 
